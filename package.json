@@ -1,0 +1,32 @@
+{
+  "name": "action-install-gh-release",
+  "version": "1.10.0",
+  "private": true,
+  "description": "Install a GitHub release binary in a GitHub Actions build environment",
+  "main": "lib/main.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaxxstorm/action-install-gh-release.git"
+  },
+  "author": "Lee Briggs",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@actions/core": "^1.10.0",
+    "@actions/exec": "^1.1.1",
+    "@actions/github": "^5.1.1",
+    "@actions/tool-cache": "^2.0.1",
+    "@octokit/plugin-throttling": "^5.0.1",
+    "cache": "github:actions/cache",
+    "eslint": "^9.2.0",
+    "minimist": "^1.2.7",
+    "mkdirp-promise": "^5.0.1",
+    "node-fetch": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^4.9.4"
+  }
+}
